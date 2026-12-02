@@ -1,0 +1,13 @@
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--lv);
+    border-radius: 6px;
+    padding: 18px 20px 20px;
+}
+
+.result {
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 18px;
+    color: var(--text-h);
+}

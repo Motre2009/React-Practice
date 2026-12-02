@@ -1,0 +1,16 @@
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--lv);
+    border-radius: 6px;
+    padding: 18px 20px 20px;
+}
+
+.active {
+    outline: 2px solid var(--text-h);
+    outline-offset: 2px;
+}
+
+.inactive {
+    opacity: 0.75;
+}

@@ -1,0 +1,18 @@
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--lv);
+    border-radius: 6px;
+    padding: 18px 20px 20px;
+}
+
+.cart {
+    margin: 4px 0 12px;
+    color: var(--text-h);
+}
+
+.clear {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border);
+}
