@@ -1,0 +1,52 @@
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 24px;
+}
+.item[data-genre='Фантастика'] {
+    border-left-color: var(--genre-1);
+}
+.item[data-genre='Детектив'] {
+    border-left-color: var(--genre-2);
+}
+.item[data-genre='Роман'] {
+    border-left-color: var(--genre-3);
+}
+.item[data-genre='Наукова'] {
+    border-left-color: var(--genre-4);
+}
+
+.title {
+    color: var(--text-h);
+    font-size: 16px;
+}
+.meta {
+    margin-top: 4px;
+    font-size: 14px;
+}
+.year {
+    font-family: var(--mono);
+    opacity: 0.8;
+}
+.delete {
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text-h);
+    font-size: 13px;
+    cursor: pointer;
+    transition:
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+.delete:hover {
+    border-color: var(--danger);
+    color: var(--danger);
+}

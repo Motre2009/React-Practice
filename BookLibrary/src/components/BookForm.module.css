@@ -1,0 +1,57 @@
+.form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: flex-start;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--genre-1);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 16px;
+}
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1 1 140px;
+}
+.field input,
+.field select {
+    padding: 8px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--text-h);
+    background: var(--bg);
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+.field input:focus,
+.field select:focus {
+    border-color: var(--accent);
+}
+.field input[aria-invalid='true'],
+.field select[aria-invalid='true'] {
+    border-color: var(--danger);
+}
+.error {
+    color: var(--danger);
+    font-size: 12px;
+}
+.submit {
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text-h);
+    font-size: 13px;
+    cursor: pointer;
+    transition:
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+.submit:hover {
+    filter: brightness(1.1);
+}
