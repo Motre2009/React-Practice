@@ -1,0 +1,25 @@
+.section {
+  margin-bottom: 28px;
+}
+
+.title {
+  margin: 0 0 12px;
+  font-size: 20px;
+  color: var(--text);
+}
+
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font-size: 15px;
+  color: var(--text);
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+}

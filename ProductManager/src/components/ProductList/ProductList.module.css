@@ -1,0 +1,112 @@
+.section {
+  margin-bottom: 28px;
+}
+
+.title {
+  margin: 0 0 14px;
+  font-size: 20px;
+  color: var(--text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.name {
+  margin: 0;
+  font-size: 17px;
+  color: var(--text);
+}
+
+.price {
+  margin: 0;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.category {
+  margin: 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+
+.description {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.inStock {
+  margin: 0;
+  font-size: 13px;
+  color: var(--success);
+}
+
+.outOfStock {
+  margin: 0;
+  font-size: 13px;
+  color: var(--danger);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.edit,
+.delete {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.edit {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.edit:hover {
+  background: var(--accent-soft);
+}
+
+.delete {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.delete:hover {
+  background: var(--danger-soft);
+}
+
+.info,
+.error {
+  margin: 0 0 12px;
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.error {
+  color: var(--danger);
+}

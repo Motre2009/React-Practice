@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Iphone 15 Pro",
+      "price": 999,
+      "category": "electronics",
+      "description": "Powerful titanium smartphone",
+      "inStock": true
+    },
+    {
+      "name": "Nike Air Zoom",
+      "price": 125,
+      "category": "clothes",
+      "description": "Легкі бігові кросівки",
+      "inStock": true,
+      "id": 2
+    },
+    {
+      "id": 3,
+      "name": "Clean Code",
+      "price": 35,
+      "category": "books",
+      "description": "Книга про чистий код",
+      "inStock": false
+    },
+    {
+      "id": 4,
+      "name": "Samsung Galaxy S24",
+      "price": 850,
+      "category": "electronics",
+      "description": "",
+      "inStock": true
+    },
+    {
+      "name": "Гірськоліжний костюм",
+      "price": 3500,
+      "category": "clothes",
+      "description": "Bukovel",
+      "inStock": true,
+      "id": 5
+    }
+  ]
+}
