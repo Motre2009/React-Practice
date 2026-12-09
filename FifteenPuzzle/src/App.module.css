@@ -1,0 +1,41 @@
+.app {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 18px 48px;
+  box-sizing: border-box;
+}
+
+.title {
+  margin: 0 0 20px;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.side {
+  display: flex;
+  flex: 1 1 300px;
+  max-width: 360px;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.message {
+  margin: 0;
+  padding: 14px 16px;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}

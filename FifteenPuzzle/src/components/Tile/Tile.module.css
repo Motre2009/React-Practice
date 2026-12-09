@@ -1,0 +1,30 @@
+.tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: clamp(20px, 5vw, 30px);
+  font-weight: 600;
+  color: var(--tile-text);
+  background: var(--tile-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.tile:hover:not(:disabled) {
+  background: var(--accent-soft);
+}
+
+.tile:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.tile:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
