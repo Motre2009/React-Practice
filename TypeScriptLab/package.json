@@ -1,0 +1,23 @@
+{
+  "name": "type-script-lab",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "task1-1": "tsx src/level1-type-guard/task1-1-total-price.ts",
+    "task1-2": "tsx src/level1-type-guard/task1-2-user-interface.ts",
+    "task1-3": "tsx src/level1-type-guard/task1-3-arrays-and-tuples.ts",
+    "task2-1": "tsx src/level2-interface-master/task2-1-union-id.ts",
+    "task2-2": "tsx src/level2-interface-master/task2-2-order-status-enum.ts",
+    "task2-3": "tsx src/level2-interface-master/task2-3-math-operation.ts",
+    "task3-1": "tsx src/level3-type-architect/task3-1-generic-wrap.ts",
+    "task3-2": "tsx src/level3-type-architect/task3-2-developer-intersection.ts",
+    "task3-3": "tsx src/level3-type-architect/task3-3-api-response.ts",
+    "run-all": "npm run task1-1 && npm run task1-2 && npm run task1-3 && npm run task2-1 && npm run task2-2 && npm run task2-3 && npm run task3-1 && npm run task3-2 && npm run task3-3"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "~7.0.2"
+  }
+}
